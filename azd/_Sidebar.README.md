@@ -6,9 +6,9 @@ With AZD, stay focused on your code by handling all pull request operations with
 
 ## Table of Contents
 
-- [Installation](INSTALLATION.md)  <!-- Updated this line -->
-- [Usage](USAGE.md)
-- [Support](SUPPORT.md)
+- [Installation](_Sidebar.INSTALLATION.md)  <!-- Updated this line -->
+- [Usage](_Sidebar.USAGE.md)
+- [Support](_Sidebar.SUPPORT.md)
 - [License](https://dorkag.com/services-terms-and-conditions)
 
 

@@ -4,6 +4,6 @@ We build IDE plugins for JetBrains to boost developer productivity. Our plugins 
 
 ## Our Plugins
 
-- [AZD](azd/README.md)
-- [QueryFlag](queryflag/README.md)
-- [GIdeaBrowser](gideaBrowser/README.md)
+- [AZD](azd/_Sidebar.README.md)
+- [QueryFlag](queryflag/_Sidebar.README.md)
+- [GIdeaBrowser](gideaBrowser/_Sidebar.README.md)

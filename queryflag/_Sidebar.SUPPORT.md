@@ -21,4 +21,4 @@ Thank you for your feedback and contributions. Your input is invaluable in helpi
 
 ---
 
-For more details on how to use the plugin, refer to [USAGE.md](USAGE.md) or visit the main [README.md](README.md) for a complete overview.
+For more details on how to use the plugin, refer to [USAGE.md](_Sidebar.USAGE.md) or visit the main [README.md](_Sidebar.README.md) for a complete overview.

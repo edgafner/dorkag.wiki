@@ -86,4 +86,4 @@ The pull request timeline is an invaluable tool for staying updated on the progr
 
 ---
 
-For detailed installation instructions, return to [INSTALLATION.md](INSTALLATION.md) or refer to the main [README.md](README.md) for a complete overview.
+For detailed installation instructions, return to [INSTALLATION.md](_Sidebar.INSTALLATION.md) or refer to the main [README.md](_Sidebar.README.md) for a complete overview.

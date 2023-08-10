@@ -27,4 +27,4 @@ Installing the AZD IntelliJ Plugin is straightforward and ensures a seamless int
 5. **Enjoy the Integration**:
     - You should now see the AZD plugin features available within your IDE, ready to streamline your Azure DevOps pull request workflows.
 
-For issues or additional support during installation, refer to the [Support](README.md#support) section in the main README.
+For issues or additional support during installation, refer to the [Support](_Sidebar.README.md#support) section in the main README.

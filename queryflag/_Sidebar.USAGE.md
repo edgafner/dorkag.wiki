@@ -28,4 +28,4 @@ With the QueryFlag plugin, you can define and execute template-based queries on 
 
 ---
 
-For detailed installation instructions, return to [INSTALLATION.md](INSTALLATION.md) or refer to the main [README.md](README.md) for a complete overview.
+For detailed installation instructions, return to [INSTALLATION.md](_Sidebar.INSTALLATION.md) or refer to the main [README.md](_Sidebar.README.md) for a complete overview.
