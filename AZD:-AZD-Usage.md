@@ -12,26 +12,26 @@ The AZD IntelliJ Plugin integrates Azure DevOps pull request workflows directly 
 ## Viewing Pull Requests
 
 1. **Access AZD Tool Window**:
-   - Navigate to the AZD tool window, typically located on the right-hand side of your IDE. </br> ![img.png](images/toolwindowIcon.png)
+   - Navigate to the AZD tool window, typically located on the right-hand side of your IDE. </br> ![img.png](azd/images/toolwindowIcon.png)
 
 2. **See Pull Requests**:
-   - Within the AZD tool window, you'll see a list of all pull requests related to your projects.
-   - Click on any pull request to view its details.
-   - Filter pull requests by Active, Closed, or Abandoned status, or by Author or Reviewers. ![img_1.png](images/prList.png)
+  - Within the AZD tool window, you'll see a list of all pull requests related to your projects.
+  - Click on any pull request to view its details.
+  - Filter pull requests by Active, Closed, or Abandoned status, or by Author or Reviewers. ![img_1.png](azd/images/prList.png)
 
 ## Managing Pull Requests
 
 1. **Open a New Pull Request**:
    - Inside the AZD tool window, click on the `+` button or search for `Create Pull Request` in the actions search.
    - Provide a title, description, add reviewers as needed, and click 'Create'.
-   - You can also initiate a pull request in Draft mode. </br> ![img_2.png](images/createPRFromActions.png) OR </br> ![img_3.png](images/createPRFromToolWindow.png)
+   - You can also initiate a pull request in Draft mode. </br> ![img_2.png](azd/images/createPRFromActions.png) OR </br> ![img_3.png](azd/images/createPRFromToolWindow.png)
 
 2. **Merge, Close or Abandon a Pull Request**:
    - Select the pull request you wish to close.
-   - You have the option to merge it, abandon it, or convert it to a draft. </br> ![img_4.png](images/prReview.png)
+   - You have the option to merge it, abandon it, or convert it to a draft. </br> ![img_4.png](azd/images/prReview.png)
 
 3. **Vote for a Pull Request**:
-   - At the bottom of each open pull request, look for the three dots menu where you can cast a vote for the selected pull request. </br> ![img.png](images/vote.png)
+  - At the bottom of each open pull request, look for the three dots menu where you can cast a vote for the selected pull request. </br> ![img.png](azd/images/vote.png)
 
 ## Reviewing Pull Requests
 
@@ -40,7 +40,7 @@ The AZD IntelliJ Plugin integrates Azure DevOps pull request workflows directly 
 
 2. **Add Comments**:
    - Highlight specific lines of code or sections to add inline comments.
-   - Click on 'Submit' after entering your comment. </br> ![img.png](images/commentOnFile.png) </br> ![img.png](images/commentPRLevel.png) 
+   - Click on 'Submit' after entering your comment. </br> ![img.png](azd/images/commentOnFile.png) </br> ![img.png](azd/images/commentPRLevel.png)
 
 3. **Reply to Existing Comments**:
    - Click on an existing comment to view options.
@@ -72,11 +72,11 @@ The timeline provides a chronological overview of significant events and interac
 
 2. **Understanding Timeline Entries**:
    - The timeline will display a variety of events, including:
-      - Comments and replies made by reviewers and contributors.
-      - Commits added or associated with the pull request.
-      - Status updates, such as when a pull request is opened, reviewed, or merged.
-      - System notifications, like CI/CD results or automated checks.
-      - Manual events like label additions or changes in assignees.
+     - Comments and replies made by reviewers and contributors.
+     - Commits added or associated with the pull request.
+     - Status updates, such as when a pull request is opened, reviewed, or merged.
+     - System notifications, like CI/CD results or automated checks.
+     - Manual events like label additions or changes in assignees.
 
 3. **Interacting with the Timeline**:
    - You can click on specific timeline entries to view more details or jump to related files or discussions.
@@ -86,4 +86,4 @@ The pull request timeline is an invaluable tool for staying updated on the progr
 
 ---
 
-For detailed installation instructions, return to [INSTALLATION.md](_Sidebar.INSTALLATION.md) or refer to the main [README.md](_Sidebar.README.md) for a complete overview.
+For detailed installation instructions, return to [INSTALLATION.md](AZD:-AZD-Installation.md) or refer to the main [README.md](Home.md) for a complete overview.
