@@ -1,4 +1,4 @@
-![AngularJS](https://angularjs.org//img/AngularJS-large.png)
+![Dorkag](banner.jpg)
 
   * [Home](https://github.com/edgafner/azd-issues-tracker/wiki/Home)
   * [AZD](https://github.com/edgafner/azd-issues-tracker/wiki/AZD)
