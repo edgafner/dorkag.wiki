@@ -1,1 +1,0 @@
-* [AZD](azd/README.md)
