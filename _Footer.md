@@ -1,1 +1,1 @@
-![logo](https://github.com/edgafner/azd-issues-tracker/assets/3816566/e74adef3-2cfd-4bfd-846d-1257e3a5eca2)
+![Dorkag](https://github.com/edgafner/azd-issues-tracker/assets/3816566/3ec271d2-3909-466f-9aca-3b3226d58492)
