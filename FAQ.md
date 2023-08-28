@@ -32,7 +32,9 @@ Follow Azure DevOps documentation [here](https://learn.microsoft.com/en-us/azure
 
 #### **How to report a bug in the plugin?**
 
-You can open a bug in the following [GitHub repository](https://github.com/edgafner/dorkag/issues). You can also do it directly from the IDE when an error occurs by clicking on the "Report" button.
+You can open a bug in [here](https://github.com/edgafner/dorkag/issues). 
+You can also do it with the preconfigured template directly from the IDE when an error occurs by clicking on the "Report" button:</br>
+
 ![img_1.png](FAQ_images/report_from_ide.png)
 
 ------
