@@ -9,6 +9,7 @@ its main features and demonstrates how to utilize them effectively.
 - [Managing Pull Requests](#managing-pull-requests)
 - [Reviewing Pull Requests](#reviewing-pull-requests)
 - [Direct Links to Azure DevOps](#direct-links-to-azure-devops)
+- [PipeLines YAML schema injection ](#direct-links-to-azure-devops)
 
 ## Viewing Pull Requests
 
@@ -67,6 +68,12 @@ its main features and demonstrates how to utilize them effectively.
 1. **Open Linked Pages**:
     - Within any pull request or comment, Azure DevOps-related links will be clickable.
     - Clicking on these links will open the corresponding Azure DevOps page in your default browser.
+
+## Pipelines YAML schema injection
+
+1. **Inject Azure DevOps pipelines YAML schema in your IDE**:
+   - By default, the plugin will inject the latest Azure DevOps pipelines YAML schema in your IDE. 
+   - You can turn this off in the plugin settings. </br> ![Pipelines YAML Schema](azd/images/azdPipelinesSettings.png)
 
 ---
 
