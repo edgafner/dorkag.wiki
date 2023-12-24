@@ -22,7 +22,7 @@ With the QueryFlag plugin, you can define and execute template-based queries on 
 ## RunQuery
 1. **Enjoy the Integration**:
     - Select a string in the text editor you want use with the query flag.
-    - Right click on it and select Query Flag in DB and the Query Flag name you chose ![img.png](images/editorquery.png)
+    - Right click on it and select Query Flag in DB and the Query Flag name you chose ![img.png](queryflag/images/editorquery.png)
     - Now Query Flag will run you query replacing the token with the selected string, and you will be able to see the results in your IDE
 
 
