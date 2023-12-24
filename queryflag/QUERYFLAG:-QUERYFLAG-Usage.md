@@ -11,7 +11,7 @@ With the QueryFlag plugin, you can define and execute template-based queries on 
 
 1. **Configure the Plugin**:
     - Navigate to the plugin's settings: Settings -> Tools -> Databases -> QueryFlag
-    - Add a new query flag: </br> ![img.png](images/addQueryFlagEntry.png)
+    - Add a new query flag: </br> ![img.png](queryflag/images/addQueryFlagEntry.png)
         - Give a short and useful name - (db-table names is consider a good practice)
         - Select your existing datasource in the DataSource combobox
         - Add a query with a token `<QUERY_FLAG_TOKEN>` to be replaced with selected string. examples:

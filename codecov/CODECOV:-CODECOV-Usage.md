@@ -11,13 +11,13 @@ accidentally change Codecov’s behavior due to an invalid configuration.
 ## Autocompletion
 
 1. **Edit Codecov.yml file **:
-    - Just start typing and the plugin will suggest the available options for you. </br> ![img.png](images/autocomplete.png)
+    - Just start typing and the plugin will suggest the available options for you. </br> ![img.png](codecov/images/autocomplete.png)
 
 ## Validate
 
 1. **Check your configuration**:
     - From the editor or directly from the project view just right-click on the file and select Validate
-      Codecov.yml </br> ![img.png](images/validate.png)
+      Codecov.yml </br> ![img.png](codecov/images/validate.png)
 
 ---
 

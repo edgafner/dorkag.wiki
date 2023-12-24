@@ -15,7 +15,7 @@ its main features and demonstrates how to utilize them effectively.
 
 1. **Access AZD Tool Window**:
     - Navigate to the AZD tool window, by default located on the right-hand side of your
-      IDE. </br></br> ![Azure DevOps ToolWindow](images/azdToolWindowIcon.png "AZD Tool Window") </br>
+      IDE. </br></br> ![Azure DevOps ToolWindow](azd/images/azdToolWindowIcon.png "AZD Tool Window") </br>
 
 2. **See Pull Requests**:
 
@@ -29,16 +29,16 @@ its main features and demonstrates how to utilize them effectively.
     - Inside the AZD tool window, click on the `+` button or search for `Create Pull Request` in the actions search.
     - Provide a title, description, add reviewers as needed, and click 'Create'.
     - You can also initiate a pull request in a Draft mode. </br> ![img_2.png](images/createPRFromActions.png)
-      OR </br> ![img_3.png](images/createPRFromToolWindow.png)
+      OR </br> ![img_3.png](azd/images/createPRFromToolWindow.png)
 
 2. **Merge, Close or Abandon a Pull Request**:
     - Select the pull request you wish to close.
-    - You have the option to merge it, abandon it, or convert it to a draft. </br> ![img_4.png](images/prReview.png)
+    - You have the option to merge it, abandon it, or convert it to a draft. </br> ![img_4.png](azd/images/prReview.png)
 
 3. **Vote for a Pull Request**:
 
 - At the bottom of each open pull request, look for the three dots menu where you can cast a vote for the selected pull
-  request. </br> ![img.png](images/vote.png)
+  request. </br> ![img.png](azd/images/vote.png)
 
 ## Reviewing Pull Requests
 
@@ -48,7 +48,7 @@ its main features and demonstrates how to utilize them effectively.
 2. **Add Comments**:
     - Highlight specific lines of code or sections to add inline comments.
     - Click on 'Submit' after entering your
-      comment. </br> ![img.png](images/commentOnFile.png) </br> ![img.png](images/commentPRLevel.png)
+      comment. </br> ![img.png](azd/images/commentOnFile.png) </br> ![img.png](azd/images/commentPRLevel.png)
 
 3. **Reply to Existing Comments**:
     - Click on an existing comment to view options.
@@ -73,7 +73,7 @@ its main features and demonstrates how to utilize them effectively.
 
 1. **Inject Azure DevOps pipelines YAML schema in your IDE**:
    - By default, the plugin will inject the latest Azure DevOps pipelines YAML schema in your IDE. 
-   - You can turn this off in the plugin settings. </br> ![Pipelines YAML Schema](images/azdPipelinesSettings.png)
+   - You can turn this off in the plugin settings. </br> ![Pipelines YAML Schema](azd/images/azdPipelinesSettings.png)
 
 ---
 
