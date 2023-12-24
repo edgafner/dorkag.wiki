@@ -23,5 +23,5 @@ Thank you for your feedback and contributions. Your input is invaluable in helpi
 
 ---
 
-For more details on how to use the plugin, refer to [USAGE.md](QUERYFLAG%3A-QUERYFLAG-Usage.md) or visit the main [README.md](Home.md) for a
+For more details on how to use the plugin, refer to [USAGE.md](QUERYFLAG:-QUERYFLAG-Usage.md) or visit the main [README.md](../Home.md) for a
 complete overview.

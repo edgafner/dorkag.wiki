@@ -22,12 +22,12 @@ Installing the AZD IntelliJ Plugin is straightforward and ensures a seamless int
 4. **Configure the Plugin**:
     - After restarting, navigate to the plugin's settings. Here, you'll be asked to enter your Azure DevOps service/server url and your
       secret Personal Access Token (PAT).</br>
-      </br> ![Azure DevOps Service - it will work with or without organization name](azd/images/azdAddAccount.png "Azure DevOps Service")</br>  
+      </br> ![Azure DevOps Service - it will work with or without organization name](images/azdAddAccount.png "Azure DevOps Service")</br>  
       </br> ![Azure DevOps Server - **url must contains the collection name
-      **](azd/images/azdAddAccountServer.png "Azure DevOps Server")</br>
-      </br> ![Azure DevOps Connect](azd/images/azdConnected.png "Azure DevOps Connected")</br>
+      **](images/azdAddAccountServer.png "Azure DevOps Server")</br>
+      </br> ![Azure DevOps Connect](images/azdConnected.png "Azure DevOps Connected")</br>
     - For more details on how to create a PAT
       see [Microsoft Doc](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=Windows)
     - Save and close.
 
-For issues or additional support during installation, refer to the [Support](AZD%3A-AZD-Support.md) section in the main README.
+For issues or additional support during installation, refer to the [Support](AZD:-AZD-Support.md) section in the main README.

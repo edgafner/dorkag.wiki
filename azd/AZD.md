@@ -6,9 +6,9 @@ With AZD, stay focused on your code by handling all pull request operations with
 
 ## Table of Contents
 
-- [Installation](AZD%3A-AZD-Installation.md)  <!-- Updated this line -->
-- [Usage](AZD%3A-AZD-Usage.md)
-- [Support](AZD%3A-AZD-Support.md)
+- [Installation](https://github.com/edgafner/azd-issues-tracker/wiki/azd/AZD%3A-AZD-Installation)
+- [Usage](https://github.com/edgafner/azd-issues-tracker/wiki/azd/AZD%3A-AZD-Usage)
+- [Support](https://github.com/edgafner/azd-issues-tracker/wiki/azd/AZD%3A-AZD-Support)
 - [License](https://dorkag.com/services-terms-and-conditions)
 
 

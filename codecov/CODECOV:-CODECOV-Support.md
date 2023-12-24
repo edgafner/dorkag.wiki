@@ -1,6 +1,6 @@
-# AZD IntelliJ Plugin Support
+# Codecov IntelliJ Plugin Support
 
-If you're encountering issues with the AZD IntelliJ Plugin or have suggestions for improvements, we're here to help!
+If you're encountering issues with the Codecov IntelliJ Plugin or have suggestions for improvements, we're here to help!
 
 ## Table of Contents
 
@@ -19,9 +19,9 @@ If you have specific concerns, questions, or require immediate assistance, pleas
 - **Website Form**: Fill out the form on our [services terms and conditions page](https://dorkag.com/dorkag#four). We'll respond as soon as
   we can.
 
-Thank you for your feedback and contributions. Your input is invaluable in helping us improve the AZD IntelliJ Plugin.
+Thank you for your feedback and contributions. Your input is invaluable in helping us improve the Codecov IntelliJ Plugin.
 
 ---
 
-For more details on how to use the plugin, refer to [USAGE.md](AZD%3A-AZD-Support.md) or visit the main [README.md](Home.md) for
-a complete overview.
+For more details on how to use the plugin, refer to [USAGE.md](CODECOV:-CODECOV-Usage.md) or visit the main [README.md](../Home.md) for a
+complete overview.

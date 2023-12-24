@@ -11,7 +11,7 @@ With the QueryFlag plugin, you can define and execute template-based queries on 
 
 1. **Configure the Plugin**:
     - Navigate to the plugin's settings: Settings -> Tools -> Databases -> QueryFlag
-    - Add a new query flag: </br> ![img.png](queryflag/images/addQueryFlagEntry.png)
+    - Add a new query flag: </br> ![img.png](images/addQueryFlagEntry.png)
         - Give a short and useful name - (db-table names is consider a good practice)
         - Select your existing datasource in the DataSource combobox
         - Add a query with a token `<QUERY_FLAG_TOKEN>` to be replaced with selected string. examples:
@@ -22,10 +22,10 @@ With the QueryFlag plugin, you can define and execute template-based queries on 
 ## RunQuery
 1. **Enjoy the Integration**:
     - Select a string in the text editor you want use with the query flag.
-    - Right click on it and select Query Flag in DB and the Query Flag name you chose ![img.png](queryflag/images/editorquery.png)
+    - Right click on it and select Query Flag in DB and the Query Flag name you chose ![img.png](images/editorquery.png)
     - Now Query Flag will run you query replacing the token with the selected string, and you will be able to see the results in your IDE
 
 
 ---
 
-For detailed installation instructions, return to [INSTALLATION.md](QUERYFLAG%3A-QUERYFLAG-Installation.md) or refer to the main [README.md](Home.md) for a complete overview.
+For detailed installation instructions, return to [INSTALLATION.md](QUERYFLAG:-QUERYFLAG-Installation.md) or refer to the main [README.md](../Home.md) for a complete overview.

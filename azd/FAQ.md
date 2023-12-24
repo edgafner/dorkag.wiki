@@ -14,13 +14,16 @@ Also, please vote for the following [ticket](https://developercommunity.visualst
 
 #### **Does the plugin support Azure DevOps Server?**
 
-Currently, the plugin supports only Azure DevOps Service. Azure DevOps Server support is planned for the future.
+Yes!! From AZD version 2024.1.1 the plugin supports Azure DevOps Server version 2020 and 2022.
+When setting your Azure DevOps Server URL, make sure to include the collection name in the URL. 
+For example, if your Azure DevOps Server URL is `https://mysazureserver/tfs/DefaultCollection`. 
 
 ------
 
 #### **Does the plugin support Azure DevOps Pipeline syntax with highlighting and auto-completion?**
 
-Currently, the plugin does not support Azure DevOps Pipeline syntax highlighting and auto-completion. This feature is planned for the future.
+Yes!! From AZD version 2024.1.1 the plugin supports Azure DevOps Pipeline syntax highlighting and auto-completion.
+This can be turned on and off in the AZD plugin settings.
 
 ------
 
@@ -55,8 +58,5 @@ In case you cannot afford the plugin, please contact us at jgafner@dorkag.com, a
 
 ## Known Issues
 * Cover all timeline events - we know that we currently miss some timeline events, so not all the Azure DevOps events are available in the plugin. We plan to cover all events in future releases.
-* Azure DevOps Server support - currently, the plugin supports only Azure DevOps Service. Azure DevOps Server support is planned for the future.
-* Azure DevOps Pipeline syntax highlighting and auto-completion - currently, the plugin does not support Azure DevOps Pipeline syntax highlighting and auto-completion. This feature is planned for the future.
-* Azure DevOps Security Group and Team - currently, we do not fully support Azure DevOps Security Group and Team. We plan to support it in future releases.
-* Azure DevOps Work Item - currently, there is no support for Azure DevOps Work Item. We plan to support it in future releases.
+* Azure DevOps Work Item - currently, there is no support for Azure DevOps Work Item. We plan to support it the upcoming releases.
 * OAuth2 authentication flow - currently, the plugin supports only PAT authentication. OAuth2 authentication flow is planned for the future.

@@ -19,4 +19,4 @@ Installing the QueryFlag IntelliJ Plugin is straightforward.
    - Click on the "Install" button next to the QueryFlag IntelliJ Plugin listing.
    - Wait for the installation to complete and restart your IDE when prompted.
 
-For issues or additional support during installation, refer to the [Support](QUERYFLAG%3A-QUERYFLAG-Support.md) section in the main README.
+For issues or additional support during installation, refer to the [Support](QUERYFLAG:-QUERYFLAG-Support.md) section in the main README.
