@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/edgafner/azd-issues-tracker/wiki/Home)
 * [AZD](azd/AZD)
-    * [Installation](./azd/AZD%3A-AZD-Installation.md)
+    * [Installation](https://github.com/edgafner/azd-issues-tracker/wiki/azd/AZD%3A-AZD-Installation)
     * [Usage](/azd/AZD%3A-AZD-Usage)
     * [Support](azd/AZD%3A-AZD-Support)
 * [QueryFlag](queryflag/QUERYFLAG)
