@@ -14,10 +14,16 @@ switching and elevate your productivity.
 
 ## Features
 
-- **View Pull Requests**: Access and see all your pull requests within your IDE.
-- **Manage Pull Requests**: Open, close, and vote for pull requests with ease.
-- **Reviewing**: Comment on, reply to, and review pull requests right where you code.
-- **Direct Links**: Instantly jump to Azure DevOps pages from the IDE.
+- 🚀**View Pull Requests**: Access and see all your pull requests within your IDE.
+- 🚀**Manage Pull Requests**: Open, close, and vote for pull requests with ease.
+- 🚀**Reviewing**: Comment on, reply to, and review pull requests right where you code.
+- 🚀**Direct Links**: Instantly jump to Azure DevOps pages from the IDE.
 
 > Note: Currently works with Personal Access Token (PAT) only.
+
+## Links
+
+- **AZD on Jetbrains Marketplace**: [AZD](https://plugins.jetbrains.com/plugin/22319-azd)
+- **AZD Issues Tracker**: [Issues Tracker](https://github.com/edgafner/dorkag/issues)
+
 

@@ -8,3 +8,9 @@ parameter from within your editor. By following a few simple steps, you can stre
 - [Support](QUERYFLAG%3A-QUERYFLAG-Support)
 - [License](https://dorkag.com/services-terms-and-conditions)
 
+
+
+## Links
+
+- **QueryFlag on Jetbrains Marketplace**: [QueryFlag](https://plugins.jetbrains.com/plugin/18269-queryflag)
+- **QueryFlag Issues Tracker**: [Issues Tracker](https://github.com/edgafner/dorkag/issues)
