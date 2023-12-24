@@ -2,16 +2,15 @@
 
 AZD is an innovative JetBrains IDE plugin that seamlessly integrates Azure DevOps pull request workflows into your development environment.
 
-With AZD, stay focused on your code by handling all pull request operations without ever leaving your IDE. Say goodbye to constant context switching and elevate your productivity.
+With AZD, stay focused on your code by handling all pull request operations without ever leaving your IDE. Say goodbye to constant context
+switching and elevate your productivity.
 
 ## Table of Contents
 
-- [Installation](https://github.com/edgafner/azd-issues-tracker/wiki/azd/AZD:-AZD-Installation)
-- [Usage](https://github.com/edgafner/azd-issues-tracker/wiki/azd/AZD:-AZD-Usage)
-- [Support](https://github.com/edgafner/azd-issues-tracker/wiki/azd/AZD:-AZD-Support)
+- [Installation](AZD%3A-AZD-Installation.md)
+- [Usage](AZD:-AZD-Usage.md)
+- [Support](AZD:-AZD-Support.md)
 - [License](https://dorkag.com/services-terms-and-conditions)
-
-
 
 ## Features
 
