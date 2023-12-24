@@ -1,4 +1,4 @@
-# Installation Guide for QueryFlag IntelliJ Plugin
+# Installation Guide for Codecov IntelliJ Plugin
 
 Installing the Codecov IntelliJ Plugin is straightforward.
 

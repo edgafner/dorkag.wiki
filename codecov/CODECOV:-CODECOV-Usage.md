@@ -1,7 +1,7 @@
-# Query Flag IntelliJ Plugin Usage Guide
+# Codecov IntelliJ Plugin Usage Guide
 
-With the Codecov plugin, you can define and execute template-based queries on selected text, making it easy to replace a single query
-parameter from within your editor. By following a few simple steps, you can streamline your workflow and improve productivity.
+Create, manage, and validate the codecov.yml right in Jetbrains's IDE. Make sure you don't commit any mistakes and
+accidentally change Codecov’s behavior due to an invalid configuration.
 
 ## Table of Contents
 

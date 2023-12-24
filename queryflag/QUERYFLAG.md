@@ -1,6 +1,9 @@
 # QueryFlag IntelliJ Plugin
 
-With the QueryFlag plugin, you can define and execute template-based queries on selected text, making it easy to replace a single query parameter from within your editor. By following a few simple steps, you can streamline your workflow and improve productivity.
+With the QueryFlag plugin, you can define and execute template-based queries on selected text, making it easy to replace a single query
+parameter from within your editor. By following a few simple steps, you can streamline your workflow and improve productivity.
+
+![QUERYFLAG](images/pluginIcon.svg)
 
 - [Installation](QUERYFLAG%3A-QUERYFLAG-Installation)
 - [Usage](QUERYFLAG%3A-QUERYFLAG-Usage)
