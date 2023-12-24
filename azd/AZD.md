@@ -7,9 +7,9 @@ switching and elevate your productivity.
 
 ## Table of Contents
 
-- [Installation](AZD%3A-AZD-Installation.md)
-- [Usage](AZD:-AZD-Usage.md)
-- [Support](AZD:-AZD-Support.md)
+- [Installation](AZD%3A-AZD-Installation)
+- [Usage](AZD:-AZD-Usage)
+- [Support](AZD:-AZD-Support)
 - [License](https://dorkag.com/services-terms-and-conditions)
 
 ## Features
