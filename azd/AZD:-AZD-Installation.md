@@ -4,7 +4,7 @@ Installing the AZD IntelliJ Plugin is straightforward and ensures a seamless int
 
 ## Prerequisites
 
-- JetBrains IDE (IntelliJ IDEA, PhpStorm, PyCharm, etc.) version 2023.2 and higher
+- Almost all JetBrains IDE (version 2023.2 and higher).
 - Active **Azure DevOps Service** account or **Azure DevOps Server** version 2020 and higher
 
 ## Steps
